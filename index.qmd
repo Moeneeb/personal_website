@@ -1,5 +1,5 @@
 ---
-title: "Initial Surname"
+title: "Moeneeb Abass"
 comments: false
 image: profile.png
 about:
@@ -10,15 +10,15 @@ about:
   image-shape: round
   links:
     - icon: envelope
-      href: mailto:surname@web.ac.za
+      href: mailto:moeneeb.abass@capetown.gov.za
     - icon: github
-      href: https://github.com/
+      href: https://github.com/Moeneeb
     - text: scholar
       href: https://scholar.google.com/
     - text: orcid
       href: https://orcid.org/
     - icon: linkedin
-      href: https://www.linkedin.com/
+      href: https://www.linkedin.com/in/moeneeb-abass-5909916a
 ---
 
 ::: {#hero-heading}
